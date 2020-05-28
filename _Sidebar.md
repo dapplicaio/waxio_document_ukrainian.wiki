@@ -13,32 +13,32 @@
 
 **[Налаштування WAX блокчейна](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%9D%D0%B0%D0%BB%D0%B0%D1%88%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F-WAX-%D0%B1%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD%D0%B0)**
 * [Установка WAX блокчейну](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-WAX-%D0%B1%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD%D1%83)
-* [Проверка установки WAX блокчейна](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-WAX-%D0%B1%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD%D0%B0)
+* [Проверка установки WAX блокчейна]()
 
-**[Настройка локальной среды dApp](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%80%D0%B5%D0%B4%D1%8B-dApp)**
-* [Запуск локальной ноды](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BD%D0%BE%D0%B4%D1%8B)
-* [Доступ к вашему локальному API](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%94%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%BC%D1%83-API)
-* [Создать кошелек](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%BA%D0%BE%D1%88%D0%B5%D0%BB%D0%B5%D0%BA)
+**[Настройка локальной среды dApp]()**
+* [Запуск локальной ноды]()
+* [Доступ к вашему локальному API]()
+* [Создать кошелек]()
 
-**[Инструментарий разработки контрактов WAX (WAX CDT)](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B9-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D0%B2-WAX-(WAX-CDT))**
-* [Установка WAX-CDT](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-WAX-CDT)
-* [Образцы контрактов WAX-CDT](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D1%8B-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D0%B2-WAX-CDT)
-* [Инструменты сборки WAX-CDT](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B8-WAX-CDT)
+**[Інструментарій розробки контрактів WAX (WAX CDT)](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D1%96%D0%B9-%D1%80%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D1%96%D0%B2-WAX-(WAX-CDT))**
+* [Установка WAX-CDT]()
+* [Образцы контрактов WAX-CDT]()
+* [Инструменты сборки WAX-CDT]()
 
-**[Руководство по быстрому запуску смарт-контрактов](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%83-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D1%83-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D0%B2)**
-* [Основы смарт-контрактов](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D0%B2)
-* [Создание смарт-контракта](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%B0)
-* [Создание учетных записей](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%83%D1%87%D0%B5%D1%82%D0%BD%D1%8B%D1%85-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B5%D0%B9)
-* [Развертывание на свой блокчейн](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A0%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%81%D0%B2%D0%BE%D0%B9-%D0%B1%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD)
+**[Руководство по быстрому запуску смарт-контрактов]()**
+* [Основы смарт-контрактов]()
+* [Создание смарт-контракта]()
+* [Создание учетных записей]()
+* [Развертывание на свой блокчейн]()
 
-**[Руководство по быстрому запуску тестовой сети WAX](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%83-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D1%83-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-WAX)**
+**[Руководство по быстрому запуску тестовой сети WAX]()**
 
-**[Развернуть свое децентрализованное приложение на WAX](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A0%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D1%8C-%D1%81%D0%B2%D0%BE%D0%B5-%D0%B4%D0%B5%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-WAX)**
+**[Развернуть свое децентрализованное приложение на WAX]()**
 * Развернуть Docker
 * Развернуть WAX-CDT
 
 ### 1.2. Обучающие материалы
-**[Генератор случайных чисел WAX (WAX RNG)](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D1%8B%D1%85-%D1%87%D0%B8%D1%81%D0%B5%D0%BB-WAX-(WAX-RNG))**
+**[Генератор випадкових чисел WAX (WAX RNG)](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D0%B2%D0%B8%D0%BF%D0%B0%D0%B4%D0%BA%D0%BE%D0%B2%D0%B8%D1%85-%D1%87%D0%B8%D1%81%D0%B5%D0%BB-WAX-(WAX-RNG))**
 * Установить и собрать WAX RNG
 
 **Создать смарт-контракт WAX RNG**
@@ -53,28 +53,28 @@
 * Разверните свой WAX NFT контракт
 * Проверь свой WAX NFT контракт
 
-**[Деинсталлировать WAX](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%94%D0%B5%D0%B8%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-WAX)**
+**[Деинсталлировать WAX]()**
 
-**[Деинсталляция WAX-CDT](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%94%D0%B5%D0%B8%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8F%D1%86%D0%B8%D1%8F-WAX-CDT)**
+**[Деинсталляция WAX-CDT]()**
 
 ### 1.3. Темы и ссылки
-**[Блокчейн Инструменты](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%91%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD-%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B)**
+**[Блокчейн Інструменти](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%91%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)**
 
-**[Поддерживаемые операционные системы](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)**
+**[Поддерживаемые операционные системы]()**
 
-**[Опции WAX-CDT](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%9E%D0%BF%D1%86%D0%B8%D0%B8-WAX-CDT)**
+**[Опции WAX-CDT]()**
 
-**[Рикардианские контракты](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A0%D0%B8%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D1%8B)**
+**[Рикардианские контракты]()**
 
-**[Рикардианские положения](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A0%D0%B8%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F)**
+**[Рикардианские положения]()**
 
 ### 1.4. Справочник по API
-**[dfuse для децентрализованных приложений WAX](https://github.com/dapplicaio/waxio_document_russian/wiki/dfuse-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-WAX)**
+**[dfuse для децентралізованих додатків WAX](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/dfuse-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%96%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%85-%D0%B4%D0%BE%D0%B4%D0%B0%D1%82%D0%BA%D1%96%D0%B2-WAX)**
 * пример dfuse
 
-**[WAX RPC API](https://github.com/dapplicaio/waxio_document_russian/wiki/WAX-RPC-API)**
+**[WAX RPC API]()**
 
-**[WAX CDT API](https://github.com/dapplicaio/waxio_document_russian/wiki/WAX-CDT-API)**
+**[WAX CDT API]()**
 
 ### 1.5. Примечания к версиям
 **Примечания к версиям WAX блокчейна**
@@ -84,4 +84,4 @@
 **Примечания к версиям WAX RNG**
 
 ### 1.6. Исправление проблем
-**[Известные проблемы](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B)**
+**[Відомі проблеми](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%92%D1%96%D0%B4%D0%BE%D0%BC%D1%96-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B8)**
