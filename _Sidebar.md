@@ -53,7 +53,7 @@
 * Розгорніть свій WAX NFT контракт
 * Перевір свій WAX NFT контракт
 
-**[Деінсталювати WAX]()**
+**[Деінсталювати WAX](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%94%D0%B5%D1%96%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D1%82%D0%B8-WAX)**
 
 **[Деінсталяція WAX-CDT]()**
 
