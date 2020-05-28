@@ -22,21 +22,21 @@ WAX Блокчейн - це форк [EOSIO](https://developers.eos.io/). цей
 ***
 
 ### Швидке розгортання Docker
-Репоз🎁иторий исходного кода WAX включает в себя пример "Hello World" для быстрого создания и развертывания смарт-контрактов в WAX блокчейне. Обратитесь к [руководству по быстрому развертыванию Docker](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%83-%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-Docker) для получения дополнительной информации.
+Репозиторій вихідного коду WAX включає в себе приклад "Hello World" для швидкого створення і розгортання смарт-контрактів в WAX блокчейні. Зверніться до [Посібнику по швидкому запуску Docker](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D1%88%D0%B2%D0%B8%D0%B4%D0%BA%D0%BE%D0%BC%D1%83-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D1%83-Docker) для отримання додаткової інформації.
 
-### Зависимости
-Полный список зависимостей смотрите в [wax-blockchain/scripts](https://github.com/worldwide-asset-exchange/wax-blockchain/tree/develop/scripts) и найдите файл `wax_build_` для вашей операционной системы.
+### Залежності
+Повний список залежностей дивіться в [wax-blockchain/scripts](https://github.com/worldwide-asset-exchange/wax-blockchain/tree/develop/scripts) і знайдіть файл `wax_build_` для вашої операційної системи.
 
-## Системные Требования
-Если вы не используете наши образы Docker, вам необходимо:
-* Обратитесь к разделу "[Поддерживаемые операционные системы](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)", чтобы убедиться, что вы соответствуете требованиям операционной системы.
+## Системні Вимоги
+Якщо ви не використовуєте наші образи Docker, вам необхідно:
+* Зверніться до розділу "[Підтримувані операційні системи](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%9F%D1%96%D0%B4%D1%82%D1%80%D0%B8%D0%BC%D1%83%D0%B2%D0%B0%D0%BD%D1%96-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D1%96-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8)", щоб переконатися, що ви відповідаєте вимогам операційної системи.
 ***
-**Пользователи Ubuntu 18.04:** ознакомьтесь с разделом "[Известные проблемы](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B)" перед началом установки блокчейна WAX.
+**Користувачі Ubuntu 18.04:** ознайомтеся з розділом "[Відомі проблеми](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%92%D1%96%D0%B4%D0%BE%D0%BC%D1%96-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B8)" перед початком установки блокчейну WAX.
 ***
-* Иметь не менее 7 ГБ свободной оперативной памяти.
-* Иметь как минимум 20 ГБ свободного места на жестком диске.
+* Мати не менше 7 ГБ вільної оперативної пам'яті.
+* Мати як мінімум 20 ГБ вільного місця на жорсткому диску.
 
-## Что дальше?
+## Що далі?
 ***
-[**Установка WAX блокчейна**](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-WAX-%D0%B1%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD%D0%B0)
+[**Установка WAX блокчейну**](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-WAX-%D0%B1%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD%D1%83)
 ***
