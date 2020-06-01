@@ -55,7 +55,7 @@
 
 **[Деінсталювати WAX](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%94%D0%B5%D1%96%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D1%82%D0%B8-WAX)**
 
-**[Деінсталяція WAX-CDT]()**
+**[Деінсталяція WAX-CDT](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%94%D0%B5%D1%96%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D1%8F%D1%86%D1%96%D1%8F-WAX-CDT)**
 
 ### 1.3. Темы и ссылки
 **[Блокчейн Інструменти](https://github.com/dapplicaio/waxio_document_ukrainian/wiki/%D0%91%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)**
